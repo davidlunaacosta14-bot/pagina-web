@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fix Stick</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#f6f1e7;
+color:#3b3b3b;
+}
+
+/* HEADER */
+
+header{
+background:#e8dfcf;
+text-align:center;
+padding:50px 20px;
+}
+
+header img{
+width:220px;
+}
+
+header h1{
+margin:10px 0;
+font-size:40px;
+letter-spacing:2px;
+}
+
+header p{
+font-size:18px;
+color:#555;
+}
+
+/* HERO */
+
+.hero{
+display:flex;
+flex-wrap:wrap;
+align-items:center;
+justify-content:center;
+gap:60px;
+padding:70px 20px;
+}
+
+.hero img{
+width: 370px;
+border-radius:12px;
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+.hero-text{
+max-width:450px;
+}
+
+.hero-text h2{
+font-size:32px;
+margin-bottom:10px;
+}
+
+button{
+background:#b08968;
+color:white;
+border:none;
+padding:14px 28px;
+font-size:16px;
+border-radius:8px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#946c4c;
+}
+
+/* BENEFICIOS */
+
+.beneficios{
+background:white;
+padding:70px 20px;
+text-align:center;
+}
+
+.beneficios h2{
+margin-bottom:40px;
+}
+
+.beneficios-grid{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+}
+
+.beneficio{
+background:#f6f1e7;
+padding:25px;
+border-radius:10px;
+width:200px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* GALERIA */
+
+.galeria{
+padding:70px 20px;
+text-align:center;
+}
+
+.imagenes{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+margin-top:40px;
+}
+
+.imagenes img{
+width: 370px;
+border-radius:10px;
+box-shadow:0 6px 15px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.imagenes img:hover{
+transform:scale(1.05);
+}
+
+.video{
+text-align:center;
+padding:70px 20px;
+background:#fff;
+}
+
+.video video{
+width:600px;
+max-width:90%;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+cursor:pointer;
+}
+
+/* POR QUE ELEGIRNOS */
+
+.info{
+background:#fff;
+padding:70px 20px;
+text-align:center;
+}
+
+.info p{
+max-width:600px;
+margin:auto;
+font-size:18px;
+line-height:1.6;
+}
+
+/* FOOTER */
+
+footer{
+background:#e8dfcf;
+text-align:center;
+padding:30px;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<img src="logo.jpeg">
+
+<h1>Fix Stick</h1>
+
+<p>La forma más práctica de llevar gel contigo</p>
+
+</header>
+
+
+<section class="hero">
+
+<img src="producto.jpg">
+
+<div class="hero-text">
+
+<h2>Gel en barra portátil</h2>
+
+<p>
+Fix Stick es un gel en formato de barra diseñado para que puedas
+llevarlo fácilmente en tu bolsa, mochila o bolsillo.
+Práctico, limpio y fácil de usar en cualquier momento.
+</p>
+
+<h3>$89 MXN</h3>
+
+<button onclick="window.location.href='compra.html'">Comprar</button>
+
+<p id="mensaje"></p>
+
+</div>
+
+</section>
+
+<section class="video">
+
+<h2>Conoce Fix Stick</h2>
+
+<video id="videoFix" controls onclick="pantallaCompleta()">
+<source src="video.mp4" type="video/mp4">
+</video>
+
+</section>
+
+<section class="beneficios">
+
+<h2>Beneficios</h2>
+
+<div class="beneficios-grid">
+
+<div class="beneficio">
+<h3>Compacto</h3>
+<p>Perfecto para llevar en cualquier bolsa.</p>
+</div>
+
+<div class="beneficio">
+<h3>Práctico</h3>
+<p>Se aplica fácil sin derrames.</p>
+</div>
+
+<div class="beneficio">
+<h3>Higiénico</h3>
+<p>Mantén tus manos limpias en todo momento.</p>
+</div>
+
+<div class="beneficio">
+<h3>Innovador</h3>
+<p>Un formato diferente al gel tradicional.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="galeria">
+
+<h2>Galería del producto</h2>
+
+<div class="imagenes">
+
+<img src="producto2.png">
+<img src="producto3.png">
+<img src="producto4.png">
+
+</div>
+
+</section>
+
+
+<section class="info">
+
+<h2>¿Por qué elegir Fix Stick?</h2>
+
+<p>
+Fix Stick nace como una solución práctica para la vida diaria.
+Su diseño compacto permite llevar gel de forma cómoda,
+sin preocuparte por derrames y siempre listo para usarse.
+Ideal para estudiantes, viajes y actividades diarias.
+</p>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Fix Stick • Proyecto escolar</p>
+
+</footer>
+
+
+<script>
+
+function comprar(){
+document.getElementById("mensaje").innerText="¡Gracias por tu compra en Fix Stick!";
+}
+
+function pantallaCompleta(){
+let video = document.getElementById("videoFix");
+
+if(video.requestFullscreen){
+video.requestFullscreen();
+}
+}
+
+</script>
+
+</body>
+
+</html>
